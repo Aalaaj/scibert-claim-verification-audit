@@ -1,0 +1,14 @@
+{
+  "abstract_label_only_precision": 0.13612565445026178,
+  "abstract_label_only_recall": 0.37320574162679426,
+  "abstract_label_only_f1": 0.19948849104859337,
+  "abstract_rationalized_precision": 0.1099476439790576,
+  "abstract_rationalized_recall": 0.3014354066985646,
+  "abstract_rationalized_f1": 0.16112531969309463,
+  "sentence_selection_precision": 0.09511343804537521,
+  "sentence_selection_recall": 0.2978142076502732,
+  "sentence_selection_f1": 0.14417989417989416,
+  "sentence_label_precision": 0.060209424083769635,
+  "sentence_label_recall": 0.1885245901639344,
+  "sentence_label_f1": 0.09126984126984126
+}

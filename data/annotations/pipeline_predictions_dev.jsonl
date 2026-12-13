@@ -1,0 +1,300 @@
+{"id": 1, "evidence": {"10608397": {"label": "SUPPORT", "sentences": [4, 8]}, "31543713": {"label": "SUPPORT", "sentences": [2, 5]}}}
+{"id": 3, "evidence": {"23389795": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 5, "evidence": {"13734012": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 13, "evidence": {"7662395": {"label": "SUPPORT", "sentences": [2, 5]}, "30786800": {"label": "CONTRADICT", "sentences": [6, 7]}}}
+{"id": 36, "evidence": {"42441846": {"label": "CONTRADICT", "sentences": [4, 5]}, "33409100": {"label": "CONTRADICT", "sentences": [1, 5]}}}
+{"id": 42, "evidence": {"40913091": {"label": "CONTRADICT", "sentences": [2, 8]}, "18174210": {"label": "CONTRADICT", "sentences": [1, 2]}}}
+{"id": 48, "evidence": {"18617259": {"label": "SUPPORT", "sentences": [3, 4]}, "13734012": {"label": "SUPPORT", "sentences": [2, 7]}}}
+{"id": 49, "evidence": {"5702790": {"label": "SUPPORT", "sentences": [2, 4]}, "5953485": {"label": "SUPPORT", "sentences": [2, 3]}}}
+{"id": 50, "evidence": {"39559521": {"label": "SUPPORT", "sentences": [2, 3]}, "8354687": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 51, "evidence": {"2140497": {"label": "SUPPORT", "sentences": [0, 9]}, "32534305": {"label": "SUPPORT", "sentences": [5, 8]}}}
+{"id": 53, "evidence": {"2140497": {"label": "CONTRADICT", "sentences": [0, 9]}, "25973484": {"label": "SUPPORT", "sentences": [4, 6]}, "32534305": {"label": "CONTRADICT", "sentences": [5, 8]}}}
+{"id": 54, "evidence": {"3973445": {"label": "CONTRADICT", "sentences": [0, 1]}}}
+{"id": 56, "evidence": {"4709641": {"label": "CONTRADICT", "sentences": [1, 2]}, "11659421": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 57, "evidence": {"4709641": {"label": "CONTRADICT", "sentences": [1, 2]}, "11659421": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 70, "evidence": {"5956380": {"label": "CONTRADICT", "sentences": [5, 6]}, "7225911": {"label": "CONTRADICT", "sentences": [3, 6]}, "4389394": {"label": "CONTRADICT", "sentences": [1, 7]}}}
+{"id": 72, "evidence": {"30369606": {"label": "SUPPORT", "sentences": [5, 6]}, "22711954": {"label": "SUPPORT", "sentences": [4, 6]}}}
+{"id": 75, "evidence": {"36233757": {"label": "CONTRADICT", "sentences": [9, 10]}, "4387784": {"label": "CONTRADICT", "sentences": [2, 10]}}}
+{"id": 94, "evidence": {"1215116": {"label": "SUPPORT", "sentences": [1, 7]}}}
+{"id": 99, "evidence": {}}
+{"id": 100, "evidence": {"4381486": {"label": "SUPPORT", "sentences": [0, 5]}, "34982259": {"label": "SUPPORT", "sentences": [1, 2]}, "25516011": {"label": "SUPPORT", "sentences": [0, 1]}}}
+{"id": 113, "evidence": {"1759213": {"label": "SUPPORT", "sentences": [6, 8]}, "14584755": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 115, "evidence": {"2140513": {"label": "SUPPORT", "sentences": [7, 8]}, "19756935": {"label": "SUPPORT", "sentences": [7, 8]}}}
+{"id": 118, "evidence": {"6372244": {"label": "SUPPORT", "sentences": [0, 4]}, "4465735": {"label": "CONTRADICT", "sentences": [2, 6]}, "13714201": {"label": "CONTRADICT", "sentences": [8, 10]}}}
+{"id": 124, "evidence": {"4883040": {"label": "SUPPORT", "sentences": [2, 10]}, "31363207": {"label": "SUPPORT", "sentences": [8, 10]}, "24241932": {"label": "SUPPORT", "sentences": [4, 7]}}}
+{"id": 127, "evidence": {}}
+{"id": 128, "evidence": {"1122279": {"label": "SUPPORT", "sentences": [3, 9]}, "23513718": {"label": "SUPPORT", "sentences": [3, 5]}, "19685306": {"label": "SUPPORT", "sentences": [7, 10]}}}
+{"id": 129, "evidence": {"27768226": {"label": "CONTRADICT", "sentences": [2, 12]}, "10577574": {"label": "CONTRADICT", "sentences": [5, 10]}}}
+{"id": 130, "evidence": {"27768226": {"label": "SUPPORT", "sentences": [2, 12]}, "10577574": {"label": "CONTRADICT", "sentences": [5, 10]}}}
+{"id": 132, "evidence": {"7613033": {"label": "CONTRADICT", "sentences": [4, 5]}, "15648443": {"label": "CONTRADICT", "sentences": [8, 9]}, "39903312": {"label": "CONTRADICT", "sentences": [1, 7]}}}
+{"id": 133, "evidence": {"45764440": {"label": "SUPPORT", "sentences": [0, 8]}}}
+{"id": 137, "evidence": {"26016929": {"label": "CONTRADICT", "sentences": [3, 9]}, "21274919": {"label": "CONTRADICT", "sentences": [6, 7]}}}
+{"id": 141, "evidence": {"14437255": {"label": "CONTRADICT", "sentences": [1, 8]}}}
+{"id": 142, "evidence": {"10582939": {"label": "SUPPORT", "sentences": [1, 12]}, "24766509": {"label": "SUPPORT", "sentences": [1, 7]}}}
+{"id": 143, "evidence": {"10582939": {"label": "SUPPORT", "sentences": [1, 12]}, "24766509": {"label": "SUPPORT", "sentences": [1, 7]}, "25985964": {"label": "SUPPORT", "sentences": [5, 9]}}}
+{"id": 146, "evidence": {"24766509": {"label": "CONTRADICT", "sentences": [1, 7]}, "25985964": {"label": "CONTRADICT", "sentences": [5, 9]}}}
+{"id": 148, "evidence": {"15728433": {"label": "CONTRADICT", "sentences": [2, 4]}, "10463997": {"label": "CONTRADICT", "sentences": [8, 12]}}}
+{"id": 163, "evidence": {"18872233": {"label": "SUPPORT", "sentences": [2, 10]}, "5824985": {"label": "SUPPORT", "sentences": [14, 16]}, "43220289": {"label": "SUPPORT", "sentences": [3, 10]}}}
+{"id": 171, "evidence": {"12670680": {"label": "SUPPORT", "sentences": [0, 4]}, "28015516": {"label": "SUPPORT", "sentences": [0, 3]}}}
+{"id": 179, "evidence": {"16322674": {"label": "CONTRADICT", "sentences": [5, 7]}, "17450673": {"label": "CONTRADICT", "sentences": [5, 8]}, "2140497": {"label": "CONTRADICT", "sentences": [0, 9]}}}
+{"id": 180, "evidence": {"16966326": {"label": "SUPPORT", "sentences": [4, 5]}, "9217800": {"label": "SUPPORT", "sentences": [5, 7]}}}
+{"id": 183, "evidence": {"23032247": {"label": "SUPPORT", "sentences": [2, 4]}, "10078024": {"label": "SUPPORT", "sentences": [2, 8]}}}
+{"id": 185, "evidence": {"21874312": {"label": "SUPPORT", "sentences": [0, 4]}, "2140497": {"label": "SUPPORT", "sentences": [0, 9]}, "32534305": {"label": "SUPPORT", "sentences": [5, 8]}}}
+{"id": 198, "evidence": {"13778710": {"label": "CONTRADICT", "sentences": [7, 8]}, "20148808": {"label": "CONTRADICT", "sentences": [4, 5]}}}
+{"id": 208, "evidence": {"2140497": {"label": "CONTRADICT", "sentences": [0, 9]}, "32534305": {"label": "CONTRADICT", "sentences": [5, 8]}}}
+{"id": 212, "evidence": {"7808055": {"label": "SUPPORT", "sentences": [1, 5]}, "4414481": {"label": "SUPPORT", "sentences": [4, 6]}}}
+{"id": 213, "evidence": {"27054878": {"label": "CONTRADICT", "sentences": [1, 6]}, "40156901": {"label": "CONTRADICT", "sentences": [1, 6]}}}
+{"id": 216, "evidence": {"21366394": {"label": "CONTRADICT", "sentences": [4, 5]}}}
+{"id": 217, "evidence": {"21366394": {"label": "SUPPORT", "sentences": [4, 5]}, "21363424": {"label": "SUPPORT", "sentences": [0, 2]}, "2042250": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 218, "evidence": {"21366394": {"label": "SUPPORT", "sentences": [3, 5]}, "888896": {"label": "SUPPORT", "sentences": [4, 9]}}}
+{"id": 219, "evidence": {"21366394": {"label": "SUPPORT", "sentences": [3, 5]}, "888896": {"label": "SUPPORT", "sentences": [4, 9]}}}
+{"id": 230, "evidence": {"3067015": {"label": "CONTRADICT", "sentences": [2, 4]}, "46437558": {"label": "CONTRADICT", "sentences": [4, 9]}}}
+{"id": 232, "evidence": {"7655029": {"label": "SUPPORT", "sentences": [1, 12]}}}
+{"id": 233, "evidence": {}}
+{"id": 236, "evidence": {"4388470": {"label": "SUPPORT", "sentences": [0, 7]}}}
+{"id": 237, "evidence": {"34386619": {"label": "SUPPORT", "sentences": [0, 1]}, "12881593": {"label": "SUPPORT", "sentences": [0, 3]}}}
+{"id": 238, "evidence": {"4463811": {"label": "SUPPORT", "sentences": [2, 4]}, "36654066": {"label": "SUPPORT", "sentences": [0, 1]}, "32556431": {"label": "SUPPORT", "sentences": [3, 7]}}}
+{"id": 239, "evidence": {"516867": {"label": "SUPPORT", "sentences": [5, 7]}, "615047": {"label": "SUPPORT", "sentences": [1, 4]}, "22264117": {"label": "SUPPORT", "sentences": [3, 5]}}}
+{"id": 248, "evidence": {"23369842": {"label": "CONTRADICT", "sentences": [2, 3]}, "25050364": {"label": "CONTRADICT", "sentences": [2, 4]}, "1568684": {"label": "CONTRADICT", "sentences": [2, 4]}}}
+{"id": 249, "evidence": {"23369842": {"label": "CONTRADICT", "sentences": [2, 3]}, "25050364": {"label": "CONTRADICT", "sentences": [2, 4]}, "1568684": {"label": "CONTRADICT", "sentences": [2, 4]}}}
+{"id": 261, "evidence": {"32322418": {"label": "SUPPORT", "sentences": [0, 3]}, "46743299": {"label": "SUPPORT", "sentences": [0, 7]}}}
+{"id": 268, "evidence": {"970012": {"label": "CONTRADICT", "sentences": [2, 4]}, "29381091": {"label": "CONTRADICT", "sentences": [1, 4]}}}
+{"id": 269, "evidence": {"970012": {"label": "CONTRADICT", "sentences": [2, 4]}, "29381091": {"label": "CONTRADICT", "sentences": [1, 4]}}}
+{"id": 274, "evidence": {"11614737": {"label": "SUPPORT", "sentences": [4, 13]}, "5114940": {"label": "SUPPORT", "sentences": [4, 5]}, "24019260": {"label": "SUPPORT", "sentences": [3, 6]}}}
+{"id": 275, "evidence": {"4961038": {"label": "SUPPORT", "sentences": [7, 8]}, "17462437": {"label": "SUPPORT", "sentences": [2, 7]}}}
+{"id": 279, "evidence": {"14376683": {"label": "SUPPORT", "sentences": [1, 4]}, "83667891": {"label": "SUPPORT", "sentences": [0, 1]}, "37677954": {"label": "SUPPORT", "sentences": [1, 4]}}}
+{"id": 294, "evidence": {"32638085": {"label": "CONTRADICT", "sentences": [0, 3]}, "10874408": {"label": "CONTRADICT", "sentences": [1, 4]}, "10086360": {"label": "CONTRADICT", "sentences": [1, 5]}}}
+{"id": 295, "evidence": {"20310709": {"label": "SUPPORT", "sentences": [2, 6]}}}
+{"id": 298, "evidence": {"39381118": {"label": "SUPPORT", "sentences": [0, 4]}, "23403754": {"label": "SUPPORT", "sentences": [2, 7]}, "10698739": {"label": "SUPPORT", "sentences": [1, 9]}}}
+{"id": 300, "evidence": {"15551129": {"label": "SUPPORT", "sentences": [2, 3]}}}
+{"id": 303, "evidence": {"4085204": {"label": "SUPPORT", "sentences": [3, 5]}, "36708463": {"label": "SUPPORT", "sentences": [7, 8]}}}
+{"id": 312, "evidence": {"13618987": {"label": "SUPPORT", "sentences": [2, 5]}}}
+{"id": 314, "evidence": {"544971": {"label": "SUPPORT", "sentences": [1, 3]}, "2638387": {"label": "SUPPORT", "sentences": [6, 7]}}}
+{"id": 324, "evidence": {"23816832": {"label": "CONTRADICT", "sentences": [3, 5]}, "4658268": {"label": "CONTRADICT", "sentences": [2, 5]}, "36345185": {"label": "CONTRADICT", "sentences": [1, 4]}}}
+{"id": 327, "evidence": {"17997584": {"label": "CONTRADICT", "sentences": [2, 3]}, "516867": {"label": "CONTRADICT", "sentences": [5, 6]}, "22867765": {"label": "CONTRADICT", "sentences": [9, 11]}}}
+{"id": 338, "evidence": {"23349986": {"label": "CONTRADICT", "sentences": [12, 15]}, "24211561": {"label": "CONTRADICT", "sentences": [5, 8]}, "14973286": {"label": "CONTRADICT", "sentences": [2, 6]}}}
+{"id": 343, "evidence": {"308862": {"label": "SUPPORT", "sentences": [5, 6]}, "7873737": {"label": "SUPPORT", "sentences": [0, 1]}}}
+{"id": 350, "evidence": {"23342686": {"label": "SUPPORT", "sentences": [1, 5]}}}
+{"id": 354, "evidence": {"8774475": {"label": "CONTRADICT", "sentences": [1, 4]}, "18953920": {"label": "CONTRADICT", "sentences": [1, 4]}, "34103335": {"label": "CONTRADICT", "sentences": [0, 6]}}}
+{"id": 362, "evidence": {"43619625": {"label": "SUPPORT", "sentences": [6, 7]}}}
+{"id": 380, "evidence": {"19005293": {"label": "CONTRADICT", "sentences": [2, 3]}}}
+{"id": 384, "evidence": {"3462075": {"label": "CONTRADICT", "sentences": [8, 10]}}}
+{"id": 385, "evidence": {}}
+{"id": 386, "evidence": {"16495649": {"label": "SUPPORT", "sentences": [0, 8]}, "27550580": {"label": "SUPPORT", "sentences": [6, 12]}}}
+{"id": 388, "evidence": {"24019260": {"label": "CONTRADICT", "sentences": [5, 7]}, "1148122": {"label": "CONTRADICT", "sentences": [3, 6]}, "21602220": {"label": "CONTRADICT", "sentences": [4, 7]}}}
+{"id": 399, "evidence": {"791050": {"label": "SUPPORT", "sentences": [0, 11]}}}
+{"id": 410, "evidence": {"29723642": {"label": "CONTRADICT", "sentences": [1, 2]}, "15889329": {"label": "CONTRADICT", "sentences": [2, 3]}}}
+{"id": 411, "evidence": {"14924526": {"label": "CONTRADICT", "sentences": [0, 1]}, "29723642": {"label": "CONTRADICT", "sentences": [1, 2]}, "15889329": {"label": "CONTRADICT", "sentences": [2, 3]}}}
+{"id": 415, "evidence": {"4709641": {"label": "SUPPORT", "sentences": [1, 2]}, "6309659": {"label": "SUPPORT", "sentences": [9, 12]}}}
+{"id": 421, "evidence": {"198309074": {"label": "SUPPORT", "sentences": [4, 6]}}}
+{"id": 431, "evidence": {"19922508": {"label": "SUPPORT", "sentences": [0, 3]}, "24746892": {"label": "SUPPORT", "sentences": [1, 5]}, "10993232": {"label": "SUPPORT", "sentences": [0, 4]}}}
+{"id": 436, "evidence": {"406733": {"label": "CONTRADICT", "sentences": [2, 4]}}}
+{"id": 437, "evidence": {"24466904": {"label": "SUPPORT", "sentences": [0, 4]}, "2359152": {"label": "SUPPORT", "sentences": [0, 9]}}}
+{"id": 439, "evidence": {"18575183": {"label": "SUPPORT", "sentences": [1, 3]}, "4423559": {"label": "SUPPORT", "sentences": [2, 5]}, "6729465": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 440, "evidence": {"18575183": {"label": "SUPPORT", "sentences": [1, 3]}, "4423559": {"label": "SUPPORT", "sentences": [2, 5]}, "6729465": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 443, "evidence": {"10165258": {"label": "SUPPORT", "sentences": [0, 3]}, "12462961": {"label": "SUPPORT", "sentences": [6, 9]}}}
+{"id": 452, "evidence": {"464511": {"label": "CONTRADICT", "sentences": [0, 4]}, "41133176": {"label": "CONTRADICT", "sentences": [5, 6]}, "4632921": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 475, "evidence": {"23576165": {"label": "SUPPORT", "sentences": [1, 3]}, "23148978": {"label": "SUPPORT", "sentences": [2, 4]}}}
+{"id": 478, "evidence": {"14767844": {"label": "SUPPORT", "sentences": [3, 5]}}}
+{"id": 491, "evidence": {}}
+{"id": 501, "evidence": {"21274919": {"label": "CONTRADICT", "sentences": [6, 7]}}}
+{"id": 502, "evidence": {}}
+{"id": 507, "evidence": {"30774694": {"label": "SUPPORT", "sentences": [2, 3]}, "35079452": {"label": "SUPPORT", "sentences": [0, 4]}, "7230315": {"label": "SUPPORT", "sentences": [0, 7]}}}
+{"id": 508, "evidence": {"25516011": {"label": "SUPPORT", "sentences": [0, 2]}, "10526279": {"label": "SUPPORT", "sentences": [5, 6]}}}
+{"id": 513, "evidence": {"13230773": {"label": "CONTRADICT", "sentences": [10, 11]}, "12770738": {"label": "CONTRADICT", "sentences": [4, 7]}, "7662395": {"label": "CONTRADICT", "sentences": [9, 11]}}}
+{"id": 514, "evidence": {"22023404": {"label": "CONTRADICT", "sentences": [3, 10]}, "3150030": {"label": "CONTRADICT", "sentences": [7, 9]}, "3222187": {"label": "CONTRADICT", "sentences": [4, 6]}}}
+{"id": 516, "evidence": {"29564505": {"label": "CONTRADICT", "sentences": [0, 13]}}}
+{"id": 517, "evidence": {"19658917": {"label": "CONTRADICT", "sentences": [7, 19]}, "17324544": {"label": "CONTRADICT", "sentences": [1, 14]}}}
+{"id": 521, "evidence": {"34873974": {"label": "CONTRADICT", "sentences": [3, 14]}, "29526125": {"label": "CONTRADICT", "sentences": [4, 9]}}}
+{"id": 525, "evidence": {"13639330": {"label": "SUPPORT", "sentences": [2, 3]}, "40667066": {"label": "SUPPORT", "sentences": [1, 6]}}}
+{"id": 527, "evidence": {"3863543": {"label": "CONTRADICT", "sentences": [1, 4]}}}
+{"id": 528, "evidence": {"5476778": {"label": "SUPPORT", "sentences": [5, 10]}, "23326722": {"label": "SUPPORT", "sentences": [0, 3]}}}
+{"id": 532, "evidence": {}}
+{"id": 533, "evidence": {}}
+{"id": 535, "evidence": {"30805636": {"label": "SUPPORT", "sentences": [4, 10]}}}
+{"id": 536, "evidence": {"17097974": {"label": "SUPPORT", "sentences": [7, 10]}}}
+{"id": 539, "evidence": {"13282296": {"label": "SUPPORT", "sentences": [0, 8]}, "6309659": {"label": "CONTRADICT", "sentences": [0, 13]}, "11953232": {"label": "CONTRADICT", "sentences": [9, 11]}}}
+{"id": 540, "evidence": {"2039912": {"label": "SUPPORT", "sentences": [2, 8]}, "17150648": {"label": "SUPPORT", "sentences": [0, 4]}, "2225918": {"label": "SUPPORT", "sentences": [0, 5]}}}
+{"id": 544, "evidence": {"44737533": {"label": "SUPPORT", "sentences": [4, 5]}, "5838067": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 549, "evidence": {"9433958": {"label": "SUPPORT", "sentences": [1, 3]}, "9539248": {"label": "SUPPORT", "sentences": [3, 4]}, "30437264": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 551, "evidence": {"8903143": {"label": "CONTRADICT", "sentences": [0, 1]}}}
+{"id": 552, "evidence": {"3828508": {"label": "SUPPORT", "sentences": [7, 10]}, "1471041": {"label": "SUPPORT", "sentences": [0, 3]}}}
+{"id": 554, "evidence": {"25251625": {"label": "SUPPORT", "sentences": [3, 9]}}}
+{"id": 560, "evidence": {"29347970": {"label": "SUPPORT", "sentences": [6, 7]}, "13398997": {"label": "SUPPORT", "sentences": [2, 5]}}}
+{"id": 569, "evidence": {}}
+{"id": 575, "evidence": {"16686383": {"label": "CONTRADICT", "sentences": [1, 6]}, "4414481": {"label": "CONTRADICT", "sentences": [1, 6]}}}
+{"id": 577, "evidence": {"42065070": {"label": "CONTRADICT", "sentences": [11, 15]}, "8133050": {"label": "SUPPORT", "sentences": [3, 8]}}}
+{"id": 578, "evidence": {"8764879": {"label": "SUPPORT", "sentences": [3, 7]}, "3559136": {"label": "SUPPORT", "sentences": [1, 2]}}}
+{"id": 587, "evidence": {"16999023": {"label": "CONTRADICT", "sentences": [0, 1]}}}
+{"id": 589, "evidence": {"10984005": {"label": "CONTRADICT", "sentences": [2, 12]}, "1831916": {"label": "CONTRADICT", "sentences": [0, 13]}}}
+{"id": 593, "evidence": {}}
+{"id": 597, "evidence": {"24205118": {"label": "CONTRADICT", "sentences": [6, 19]}, "27446873": {"label": "CONTRADICT", "sentences": [2, 11]}, "46695481": {"label": "CONTRADICT", "sentences": [5, 9]}}}
+{"id": 598, "evidence": {"27446873": {"label": "SUPPORT", "sentences": [2, 3]}, "24205118": {"label": "SUPPORT", "sentences": [6, 19]}, "46695481": {"label": "SUPPORT", "sentences": [0, 9]}}}
+{"id": 613, "evidence": {"9638032": {"label": "SUPPORT", "sentences": [3, 4]}, "16090672": {"label": "SUPPORT", "sentences": [2, 4]}}}
+{"id": 619, "evidence": {"21258863": {"label": "CONTRADICT", "sentences": [1, 6]}, "3619931": {"label": "CONTRADICT", "sentences": [3, 4]}, "22621251": {"label": "CONTRADICT", "sentences": [6, 7]}}}
+{"id": 623, "evidence": {"25599283": {"label": "SUPPORT", "sentences": [1, 8]}}}
+{"id": 628, "evidence": {}}
+{"id": 636, "evidence": {"22025252": {"label": "SUPPORT", "sentences": [3, 12]}, "42708716": {"label": "SUPPORT", "sentences": [0, 2]}, "34071621": {"label": "SUPPORT", "sentences": [2, 3]}}}
+{"id": 637, "evidence": {"73473433": {"label": "SUPPORT", "sentences": [5, 6]}}}
+{"id": 641, "evidence": {"24865781": {"label": "SUPPORT", "sentences": [0, 2]}, "24159217": {"label": "SUPPORT", "sentences": [4, 9]}}}
+{"id": 644, "evidence": {"24921368": {"label": "SUPPORT", "sentences": [2, 3]}, "41298619": {"label": "SUPPORT", "sentences": [4, 10]}}}
+{"id": 649, "evidence": {"12789595": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 659, "evidence": {"1215116": {"label": "SUPPORT", "sentences": [1, 7]}}}
+{"id": 660, "evidence": {}}
+{"id": 674, "evidence": {"2095573": {"label": "CONTRADICT", "sentences": [0, 11]}, "9814332": {"label": "CONTRADICT", "sentences": [4, 7]}, "15360986": {"label": "CONTRADICT", "sentences": [0, 1]}}}
+{"id": 684, "evidence": {"34386619": {"label": "CONTRADICT", "sentences": [0, 1]}, "12881593": {"label": "CONTRADICT", "sentences": [0, 3]}}}
+{"id": 690, "evidence": {"18750453": {"label": "CONTRADICT", "sentences": [1, 5]}, "42291761": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 691, "evidence": {"28195565": {"label": "CONTRADICT", "sentences": [3, 5]}, "24881307": {"label": "CONTRADICT", "sentences": [2, 7]}}}
+{"id": 692, "evidence": {"24088502": {"label": "CONTRADICT", "sentences": [2, 10]}, "40900567": {"label": "CONTRADICT", "sentences": [1, 3]}}}
+{"id": 693, "evidence": {"27049238": {"label": "SUPPORT", "sentences": [0, 1]}, "24088502": {"label": "SUPPORT", "sentences": [2, 10]}, "40900567": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 700, "evidence": {"16557565": {"label": "CONTRADICT", "sentences": [3, 5]}}}
+{"id": 702, "evidence": {"16557565": {"label": "CONTRADICT", "sentences": [3, 5]}, "38675228": {"label": "CONTRADICT", "sentences": [2, 3]}}}
+{"id": 715, "evidence": {"23830488": {"label": "SUPPORT", "sentences": [7, 8]}, "18421962": {"label": "SUPPORT", "sentences": [2, 5]}}}
+{"id": 716, "evidence": {"23830488": {"label": "SUPPORT", "sentences": [7, 8]}, "23581096": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 718, "evidence": {"17587795": {"label": "SUPPORT", "sentences": [4, 6]}, "18895793": {"label": "SUPPORT", "sentences": [13, 16]}, "4679264": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 721, "evidence": {"1834762": {"label": "SUPPORT", "sentences": [3, 4]}, "28149602": {"label": "SUPPORT", "sentences": [3, 5]}, "33904789": {"label": "SUPPORT", "sentences": [2, 5]}}}
+{"id": 723, "evidence": {"5531479": {"label": "SUPPORT", "sentences": [5, 6]}, "20608982": {"label": "SUPPORT", "sentences": [2, 4]}}}
+{"id": 727, "evidence": {"22406695": {"label": "CONTRADICT", "sentences": [3, 4]}, "14492339": {"label": "CONTRADICT", "sentences": [1, 4]}}}
+{"id": 728, "evidence": {"22406695": {"label": "CONTRADICT", "sentences": [3, 4]}, "36444198": {"label": "CONTRADICT", "sentences": [9, 11]}}}
+{"id": 729, "evidence": {"18038250": {"label": "SUPPORT", "sentences": [4, 5]}, "4662264": {"label": "SUPPORT", "sentences": [2, 3]}}}
+{"id": 742, "evidence": {"32159283": {"label": "CONTRADICT", "sentences": [5, 8]}, "34873974": {"label": "CONTRADICT", "sentences": [11, 12]}, "5884524": {"label": "CONTRADICT", "sentences": [1, 8]}}}
+{"id": 743, "evidence": {"32159283": {"label": "SUPPORT", "sentences": [5, 8]}, "34873974": {"label": "SUPPORT", "sentences": [11, 12]}, "5884524": {"label": "SUPPORT", "sentences": [1, 8]}}}
+{"id": 744, "evidence": {"4138659": {"label": "SUPPORT", "sentences": [2, 3]}, "8460275": {"label": "SUPPORT", "sentences": [2, 6]}, "6454371": {"label": "SUPPORT", "sentences": [0, 2]}}}
+{"id": 756, "evidence": {"2831620": {"label": "SUPPORT", "sentences": [0, 3]}, "27134527": {"label": "SUPPORT", "sentences": [0, 2]}}}
+{"id": 759, "evidence": {"3929361": {"label": "SUPPORT", "sentences": [1, 7]}}}
+{"id": 768, "evidence": {"19497526": {"label": "SUPPORT", "sentences": [1, 2]}}}
+{"id": 770, "evidence": {"15476777": {"label": "CONTRADICT", "sentences": [0, 16]}, "7165938": {"label": "CONTRADICT", "sentences": [7, 8]}, "2492146": {"label": "CONTRADICT", "sentences": [0, 14]}}}
+{"id": 775, "evidence": {"13025574": {"label": "SUPPORT", "sentences": [0, 3]}}}
+{"id": 781, "evidence": {"8246922": {"label": "SUPPORT", "sentences": [2, 7]}, "40632104": {"label": "SUPPORT", "sentences": [2, 4]}}}
+{"id": 783, "evidence": {"39084565": {"label": "SUPPORT", "sentences": [1, 7]}, "8246922": {"label": "SUPPORT", "sentences": [2, 3]}}}
+{"id": 784, "evidence": {"8318286": {"label": "SUPPORT", "sentences": [2, 3]}, "23535770": {"label": "SUPPORT", "sentences": [3, 11]}, "28530299": {"label": "SUPPORT", "sentences": [1, 4]}}}
+{"id": 785, "evidence": {"54440": {"label": "CONTRADICT", "sentences": [2, 3]}, "8202880": {"label": "CONTRADICT", "sentences": [0, 3]}}}
+{"id": 793, "evidence": {"8425533": {"label": "CONTRADICT", "sentences": [0, 4]}, "8551160": {"label": "CONTRADICT", "sentences": [1, 4]}}}
+{"id": 800, "evidence": {"9291668": {"label": "SUPPORT", "sentences": [1, 8]}, "22264117": {"label": "SUPPORT", "sentences": [3, 5]}}}
+{"id": 805, "evidence": {"22180793": {"label": "SUPPORT", "sentences": [3, 7]}, "36642096": {"label": "SUPPORT", "sentences": [4, 7]}, "17188921": {"label": "CONTRADICT", "sentences": [5, 7]}}}
+{"id": 808, "evidence": {"36606083": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 811, "evidence": {"19799455": {"label": "SUPPORT", "sentences": [4, 8]}, "17081238": {"label": "SUPPORT", "sentences": [1, 2]}, "34733465": {"label": "SUPPORT", "sentences": [1, 5]}}}
+{"id": 814, "evidence": {"21551568": {"label": "SUPPORT", "sentences": [7, 9]}, "34016944": {"label": "SUPPORT", "sentences": [4, 9]}}}
+{"id": 820, "evidence": {"19238": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 821, "evidence": {"19238": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 823, "evidence": {"15319019": {"label": "SUPPORT", "sentences": [7, 14]}, "39443128": {"label": "SUPPORT", "sentences": [1, 2]}}}
+{"id": 830, "evidence": {"12737132": {"label": "SUPPORT", "sentences": [0, 5]}, "52873726": {"label": "SUPPORT", "sentences": [1, 7]}, "34445160": {"label": "SUPPORT", "sentences": [1, 8]}}}
+{"id": 831, "evidence": {"12737132": {"label": "CONTRADICT", "sentences": [0, 5]}, "34445160": {"label": "CONTRADICT", "sentences": [8, 9]}, "11535539": {"label": "CONTRADICT", "sentences": [2, 7]}}}
+{"id": 832, "evidence": {"30303335": {"label": "SUPPORT", "sentences": [3, 6]}, "37964706": {"label": "SUPPORT", "sentences": [2, 4]}}}
+{"id": 834, "evidence": {"12631182": {"label": "SUPPORT", "sentences": [6, 8]}, "46328296": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 837, "evidence": {"16346504": {"label": "SUPPORT", "sentences": [4, 8]}}}
+{"id": 839, "evidence": {"169264": {"label": "SUPPORT", "sentences": [2, 6]}, "17327939": {"label": "SUPPORT", "sentences": [2, 3]}}}
+{"id": 845, "evidence": {"17741440": {"label": "SUPPORT", "sentences": [1, 2]}, "29399239": {"label": "SUPPORT", "sentences": [0, 1]}, "9878167": {"label": "SUPPORT", "sentences": [0, 5]}}}
+{"id": 847, "evidence": {"33835579": {"label": "CONTRADICT", "sentences": [4, 9]}}}
+{"id": 852, "evidence": {"13843341": {"label": "CONTRADICT", "sentences": [7, 10]}, "474325": {"label": "CONTRADICT", "sentences": [1, 5]}, "14361849": {"label": "CONTRADICT", "sentences": [4, 5]}}}
+{"id": 859, "evidence": {"1982286": {"label": "SUPPORT", "sentences": [3, 5]}, "25726838": {"label": "SUPPORT", "sentences": [9, 10]}, "12315072": {"label": "SUPPORT", "sentences": [1, 4]}}}
+{"id": 870, "evidence": {"25973484": {"label": "CONTRADICT", "sentences": [0, 4]}}}
+{"id": 873, "evidence": {"25973484": {"label": "SUPPORT", "sentences": [6, 7]}}}
+{"id": 879, "evidence": {"8219248": {"label": "CONTRADICT", "sentences": [4, 7]}}}
+{"id": 880, "evidence": {}}
+{"id": 882, "evidence": {"14803797": {"label": "CONTRADICT", "sentences": [0, 1]}, "12709184": {"label": "CONTRADICT", "sentences": [9, 10]}, "6793674": {"label": "CONTRADICT", "sentences": [0, 12]}}}
+{"id": 887, "evidence": {"2140513": {"label": "SUPPORT", "sentences": [3, 5]}}}
+{"id": 903, "evidence": {"10648422": {"label": "SUPPORT", "sentences": [4, 5]}, "26068103": {"label": "SUPPORT", "sentences": [9, 10]}}}
+{"id": 904, "evidence": {"7370282": {"label": "SUPPORT", "sentences": [1, 6]}, "188911": {"label": "SUPPORT", "sentences": [10, 12]}, "3506723": {"label": "SUPPORT", "sentences": [0, 2]}}}
+{"id": 907, "evidence": {"25726838": {"label": "SUPPORT", "sentences": [4, 5]}}}
+{"id": 911, "evidence": {"11254556": {"label": "SUPPORT", "sentences": [3, 9]}, "14188138": {"label": "SUPPORT", "sentences": [3, 6]}, "44500794": {"label": "SUPPORT", "sentences": [1, 10]}}}
+{"id": 913, "evidence": {"712078": {"label": "CONTRADICT", "sentences": [4, 6]}}}
+{"id": 914, "evidence": {"712078": {"label": "SUPPORT", "sentences": [2, 6]}}}
+{"id": 921, "evidence": {}}
+{"id": 922, "evidence": {"17077004": {"label": "SUPPORT", "sentences": [0, 9]}}}
+{"id": 936, "evidence": {"5483793": {"label": "SUPPORT", "sentences": [3, 4]}, "20457190": {"label": "SUPPORT", "sentences": [8, 10]}, "18758057": {"label": "SUPPORT", "sentences": [3, 7]}}}
+{"id": 956, "evidence": {"11090688": {"label": "SUPPORT", "sentences": [1, 4]}, "31107919": {"label": "SUPPORT", "sentences": [6, 7]}}}
+{"id": 957, "evidence": {"13492264": {"label": "SUPPORT", "sentences": [3, 6]}, "123859": {"label": "SUPPORT", "sentences": [0, 6]}}}
+{"id": 960, "evidence": {"8780599": {"label": "SUPPORT", "sentences": [5, 6]}, "6525844": {"label": "SUPPORT", "sentences": [8, 11]}, "25355575": {"label": "SUPPORT", "sentences": [6, 7]}}}
+{"id": 967, "evidence": {"2119889": {"label": "SUPPORT", "sentences": [3, 5]}, "8997410": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 971, "evidence": {"829646": {"label": "SUPPORT", "sentences": [3, 5]}, "23136735": {"label": "SUPPORT", "sentences": [0, 4]}, "27446873": {"label": "SUPPORT", "sentences": [0, 5]}}}
+{"id": 975, "evidence": {"3475317": {"label": "SUPPORT", "sentences": [4, 7]}, "29509926": {"label": "SUPPORT", "sentences": [2, 6]}}}
+{"id": 982, "evidence": {"2988714": {"label": "SUPPORT", "sentences": [1, 2]}, "33912020": {"label": "SUPPORT", "sentences": [1, 4]}, "22938539": {"label": "SUPPORT", "sentences": [2, 7]}}}
+{"id": 985, "evidence": {"6828370": {"label": "SUPPORT", "sentences": [2, 3]}, "34071621": {"label": "SUPPORT", "sentences": [2, 5]}}}
+{"id": 993, "evidence": {"25842866": {"label": "CONTRADICT", "sentences": [0, 8]}, "26118532": {"label": "CONTRADICT", "sentences": [1, 5]}}}
+{"id": 1012, "evidence": {"9745001": {"label": "SUPPORT", "sentences": [0, 12]}, "26026009": {"label": "SUPPORT", "sentences": [0, 16]}, "6751418": {"label": "CONTRADICT", "sentences": [20, 22]}}}
+{"id": 1014, "evidence": {"6277638": {"label": "CONTRADICT", "sentences": [3, 5]}, "2266471": {"label": "CONTRADICT", "sentences": [3, 12]}}}
+{"id": 1019, "evidence": {}}
+{"id": 1020, "evidence": {"9433958": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 1021, "evidence": {"9433958": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 1024, "evidence": {"14530534": {"label": "SUPPORT", "sentences": [3, 5]}, "5373138": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 1029, "evidence": {"25571386": {"label": "CONTRADICT", "sentences": [1, 3]}}}
+{"id": 1041, "evidence": {"9451052": {"label": "CONTRADICT", "sentences": [3, 4]}, "5966635": {"label": "CONTRADICT", "sentences": [0, 4]}, "15778034": {"label": "CONTRADICT", "sentences": [5, 6]}}}
+{"id": 1049, "evidence": {"28928964": {"label": "CONTRADICT", "sentences": [3, 6]}}}
+{"id": 1062, "evidence": {"20381484": {"label": "SUPPORT", "sentences": [8, 10]}, "25748308": {"label": "SUPPORT", "sentences": [1, 4]}, "18678095": {"label": "SUPPORT", "sentences": [4, 6]}}}
+{"id": 1086, "evidence": {"39281140": {"label": "SUPPORT", "sentences": [1, 9]}, "5691302": {"label": "SUPPORT", "sentences": [5, 13]}}}
+{"id": 1088, "evidence": {"14863011": {"label": "SUPPORT", "sentences": [3, 4]}, "3840043": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 1089, "evidence": {"17628888": {"label": "SUPPORT", "sentences": [4, 5]}, "23577014": {"label": "SUPPORT", "sentences": [2, 5]}}}
+{"id": 1099, "evidence": {"21557614": {"label": "CONTRADICT", "sentences": [0, 2]}, "2423940": {"label": "CONTRADICT", "sentences": [1, 2]}, "1522336": {"label": "CONTRADICT", "sentences": [0, 3]}}}
+{"id": 1100, "evidence": {"21557614": {"label": "CONTRADICT", "sentences": [0, 2]}, "2423940": {"label": "CONTRADICT", "sentences": [1, 2]}, "1522336": {"label": "CONTRADICT", "sentences": [0, 3]}}}
+{"id": 1104, "evidence": {"3898784": {"label": "CONTRADICT", "sentences": [10, 13]}, "20554003": {"label": "CONTRADICT", "sentences": [2, 6]}}}
+{"id": 1107, "evidence": {"20532591": {"label": "SUPPORT", "sentences": [3, 6]}, "29381091": {"label": "SUPPORT", "sentences": [1, 2]}, "14865329": {"label": "SUPPORT", "sentences": [4, 6]}}}
+{"id": 1110, "evidence": {}}
+{"id": 1121, "evidence": {"10790846": {"label": "CONTRADICT", "sentences": [8, 10]}, "23076291": {"label": "CONTRADICT", "sentences": [12, 14]}, "10009203": {"label": "CONTRADICT", "sentences": [6, 10]}}}
+{"id": 1130, "evidence": {"33535222": {"label": "SUPPORT", "sentences": [3, 6]}}}
+{"id": 1132, "evidence": {"2714623": {"label": "SUPPORT", "sentences": [1, 5]}, "20457190": {"label": "SUPPORT", "sentences": [2, 8]}, "33499189": {"label": "SUPPORT", "sentences": [0, 4]}}}
+{"id": 1137, "evidence": {"11578459": {"label": "CONTRADICT", "sentences": [2, 4]}, "18600579": {"label": "CONTRADICT", "sentences": [1, 4]}}}
+{"id": 1140, "evidence": {"25513319": {"label": "SUPPORT", "sentences": [7, 8]}}}
+{"id": 1144, "evidence": {"9822397": {"label": "CONTRADICT", "sentences": [1, 6]}, "10071552": {"label": "CONTRADICT", "sentences": [0, 8]}}}
+{"id": 1146, "evidence": {}}
+{"id": 1150, "evidence": {"28614776": {"label": "SUPPORT", "sentences": [4, 6]}}}
+{"id": 1163, "evidence": {"15305881": {"label": "SUPPORT", "sentences": [2, 6]}, "10071552": {"label": "SUPPORT", "sentences": [3, 4]}, "8065561": {"label": "SUPPORT", "sentences": [0, 1]}}}
+{"id": 1175, "evidence": {"38899659": {"label": "SUPPORT", "sentences": [2, 3]}, "16058322": {"label": "SUPPORT", "sentences": [6, 9]}, "10627801": {"label": "SUPPORT", "sentences": [1, 5]}}}
+{"id": 1179, "evidence": {"10627801": {"label": "SUPPORT", "sentences": [0, 1]}, "16058322": {"label": "SUPPORT", "sentences": [2, 6]}, "2566674": {"label": "SUPPORT", "sentences": [5, 6]}}}
+{"id": 1180, "evidence": {"2566674": {"label": "SUPPORT", "sentences": [5, 6]}, "16058322": {"label": "SUPPORT", "sentences": [2, 11]}}}
+{"id": 1185, "evidence": {"16737210": {"label": "SUPPORT", "sentences": [1, 10]}, "41774099": {"label": "SUPPORT", "sentences": [0, 6]}}}
+{"id": 1187, "evidence": {"12737132": {"label": "SUPPORT", "sentences": [2, 4]}, "52873726": {"label": "SUPPORT", "sentences": [3, 5]}, "5116145": {"label": "SUPPORT", "sentences": [1, 2]}}}
+{"id": 1191, "evidence": {"12438901": {"label": "CONTRADICT", "sentences": [1, 15]}, "19205326": {"label": "CONTRADICT", "sentences": [5, 7]}, "11498670": {"label": "CONTRADICT", "sentences": [3, 6]}}}
+{"id": 1194, "evidence": {"24706198": {"label": "SUPPORT", "sentences": [3, 7]}, "14920021": {"label": "SUPPORT", "sentences": [7, 8]}, "11419230": {"label": "SUPPORT", "sentences": [3, 5]}}}
+{"id": 1196, "evidence": {"154243324": {"label": "SUPPORT", "sentences": [5, 6]}}}
+{"id": 1197, "evidence": {"154243324": {"label": "CONTRADICT", "sentences": [5, 6]}}}
+{"id": 1199, "evidence": {"7454794": {"label": "SUPPORT", "sentences": [1, 5]}, "21557614": {"label": "SUPPORT", "sentences": [1, 2]}, "40156901": {"label": "SUPPORT", "sentences": [5, 9]}}}
+{"id": 1200, "evidence": {"9846940": {"label": "SUPPORT", "sentences": [5, 6]}, "15472716": {"label": "SUPPORT", "sentences": [5, 6]}}}
+{"id": 1202, "evidence": {"29509926": {"label": "SUPPORT", "sentences": [4, 6]}, "3475317": {"label": "SUPPORT", "sentences": [4, 8]}}}
+{"id": 1204, "evidence": {"31141365": {"label": "SUPPORT", "sentences": [0, 4]}}}
+{"id": 1207, "evidence": {"27061085": {"label": "SUPPORT", "sentences": [3, 5]}}}
+{"id": 1213, "evidence": {"36444198": {"label": "SUPPORT", "sentences": [9, 11]}, "7489663": {"label": "SUPPORT", "sentences": [1, 4]}, "7948486": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 1216, "evidence": {"24142891": {"label": "SUPPORT", "sentences": [3, 6]}}}
+{"id": 1221, "evidence": {"4325398": {"label": "SUPPORT", "sentences": [1, 4]}}}
+{"id": 1225, "evidence": {"7165938": {"label": "SUPPORT", "sentences": [8, 11]}, "39903312": {"label": "SUPPORT", "sentences": [0, 11]}}}
+{"id": 1226, "evidence": {"24731248": {"label": "SUPPORT", "sentences": [1, 5]}, "24713020": {"label": "SUPPORT", "sentences": [2, 5]}}}
+{"id": 1232, "evidence": {"13905670": {"label": "SUPPORT", "sentences": [3, 4]}}}
+{"id": 1241, "evidence": {"17933691": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 1245, "evidence": {"39593548": {"label": "SUPPORT", "sentences": [5, 10]}, "29107210": {"label": "SUPPORT", "sentences": [2, 7]}}}
+{"id": 1259, "evidence": {"12438901": {"label": "SUPPORT", "sentences": [0, 16]}, "13069283": {"label": "SUPPORT", "sentences": [2, 7]}, "25973484": {"label": "SUPPORT", "sentences": [0, 2]}}}
+{"id": 1262, "evidence": {"44172171": {"label": "SUPPORT", "sentences": [1, 4]}, "5765455": {"label": "SUPPORT", "sentences": [2, 5]}, "42520882": {"label": "SUPPORT", "sentences": [1, 2]}}}
+{"id": 1266, "evidence": {"37480103": {"label": "SUPPORT", "sentences": [3, 12]}, "32534305": {"label": "SUPPORT", "sentences": [6, 8]}}}
+{"id": 1270, "evidence": {"14843502": {"label": "SUPPORT", "sentences": [8, 10]}, "13900610": {"label": "SUPPORT", "sentences": [7, 8]}, "20491205": {"label": "SUPPORT", "sentences": [0, 3]}}}
+{"id": 1271, "evidence": {"13768432": {"label": "SUPPORT", "sentences": [1, 10]}, "38040186": {"label": "SUPPORT", "sentences": [6, 8]}}}
+{"id": 1272, "evidence": {"24760136": {"label": "SUPPORT", "sentences": [1, 5]}, "15685921": {"label": "SUPPORT", "sentences": [0, 2]}}}
+{"id": 1273, "evidence": {"11041152": {"label": "SUPPORT", "sentences": [3, 5]}, "1684489": {"label": "SUPPORT", "sentences": [1, 8]}, "7681810": {"label": "SUPPORT", "sentences": [0, 2]}}}
+{"id": 1274, "evidence": {"7145763": {"label": "SUPPORT", "sentences": [0, 2]}}}
+{"id": 1278, "evidence": {"14973286": {"label": "CONTRADICT", "sentences": [2, 6]}, "52188256": {"label": "CONTRADICT", "sentences": [2, 3]}}}
+{"id": 1279, "evidence": {"17163294": {"label": "SUPPORT", "sentences": [4, 5]}, "14973286": {"label": "SUPPORT", "sentences": [2, 6]}}}
+{"id": 1280, "evidence": {"29214508": {"label": "SUPPORT", "sentences": [1, 4]}, "36233757": {"label": "SUPPORT", "sentences": [0, 4]}}}
+{"id": 1281, "evidence": {"29214508": {"label": "SUPPORT", "sentences": [1, 3]}, "82665667": {"label": "SUPPORT", "sentences": [1, 2]}}}
+{"id": 1282, "evidence": {}}
+{"id": 1290, "evidence": {"4687948": {"label": "CONTRADICT", "sentences": [8, 13]}, "22420524": {"label": "CONTRADICT", "sentences": [10, 12]}, "2391552": {"label": "CONTRADICT", "sentences": [8, 11]}}}
+{"id": 1292, "evidence": {"198133135": {"label": "CONTRADICT", "sentences": [1, 10]}}}
+{"id": 1298, "evidence": {"11718220": {"label": "CONTRADICT", "sentences": [1, 13]}, "79231308": {"label": "CONTRADICT", "sentences": [4, 8]}, "34338075": {"label": "CONTRADICT", "sentences": [6, 7]}}}
+{"id": 1303, "evidence": {}}
+{"id": 1316, "evidence": {"43587663": {"label": "SUPPORT", "sentences": [4, 5]}, "23073816": {"label": "SUPPORT", "sentences": [2, 3]}}}
+{"id": 1319, "evidence": {"16284655": {"label": "SUPPORT", "sentences": [1, 3]}, "37699461": {"label": "SUPPORT", "sentences": [3, 7]}}}
+{"id": 1320, "evidence": {"16284655": {"label": "CONTRADICT", "sentences": [0, 1]}, "16375102": {"label": "CONTRADICT", "sentences": [3, 4]}}}
+{"id": 1332, "evidence": {"9334631": {"label": "SUPPORT", "sentences": [1, 5]}}}
+{"id": 1335, "evidence": {}}
+{"id": 1336, "evidence": {}}
+{"id": 1337, "evidence": {"15248287": {"label": "SUPPORT", "sentences": [6, 7]}, "1635872": {"label": "SUPPORT", "sentences": [5, 6]}}}
+{"id": 1339, "evidence": {"15482274": {"label": "CONTRADICT", "sentences": [9, 10]}}}
+{"id": 1344, "evidence": {"9559146": {"label": "SUPPORT", "sentences": [2, 3]}, "6896063": {"label": "SUPPORT", "sentences": [1, 4]}, "42489926": {"label": "SUPPORT", "sentences": [5, 6]}}}
+{"id": 1352, "evidence": {}}
+{"id": 1359, "evidence": {"5114940": {"label": "CONTRADICT", "sentences": [22, 37]}, "24019260": {"label": "CONTRADICT", "sentences": [5, 8]}}}
+{"id": 1362, "evidence": {"1122279": {"label": "SUPPORT", "sentences": [3, 9]}, "23513718": {"label": "SUPPORT", "sentences": [3, 5]}, "19685306": {"label": "SUPPORT", "sentences": [7, 10]}}}
+{"id": 1363, "evidence": {"1122279": {"label": "CONTRADICT", "sentences": [6, 9]}}}
+{"id": 1368, "evidence": {"30720103": {"label": "SUPPORT", "sentences": [4, 5]}}}
+{"id": 1370, "evidence": {"17450673": {"label": "CONTRADICT", "sentences": [5, 8]}, "30720103": {"label": "CONTRADICT", "sentences": [4, 5]}}}
+{"id": 1379, "evidence": {"17450673": {"label": "CONTRADICT", "sentences": [3, 8]}, "16322674": {"label": "CONTRADICT", "sentences": [5, 10]}, "37480103": {"label": "CONTRADICT", "sentences": [0, 11]}}}
+{"id": 1382, "evidence": {"1344498": {"label": "SUPPORT", "sentences": [1, 3]}}}
+{"id": 1385, "evidence": {"306006": {"label": "CONTRADICT", "sentences": [2, 4]}, "9283422": {"label": "CONTRADICT", "sentences": [3, 6]}}}
+{"id": 1389, "evidence": {"23895668": {"label": "SUPPORT", "sentences": [2, 3]}, "20943272": {"label": "SUPPORT", "sentences": [5, 6]}}}
+{"id": 1395, "evidence": {"19343151": {"label": "SUPPORT", "sentences": [2, 9]}, "18218379": {"label": "SUPPORT", "sentences": [1, 2]}}}

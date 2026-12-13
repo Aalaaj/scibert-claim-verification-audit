@@ -1,0 +1,7 @@
+,nei_recall_cited_no_evidence,nei_recall_cited_no_evidence,nei_recall_random_negative,nei_recall_random_negative,support_f1,support_f1,contradict_f1,contradict_f1,macro_f1,macro_f1,accuracy,accuracy
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+cap,,,,,,,,,,,,
+1x,1.0,0.0,1.0,0.0,0.721,0.037,0.488,0.026,0.736,0.019,0.886,0.011
+2x,1.0,0.0,1.0,0.0,0.701,0.048,0.491,0.017,0.73,0.022,0.88,0.015
+4x,0.988,0.011,1.0,0.0,0.728,0.057,0.491,0.03,0.739,0.026,0.888,0.017
+none,0.988,0.021,1.0,0.0,0.735,0.038,0.441,0.045,0.725,0.028,0.885,0.015

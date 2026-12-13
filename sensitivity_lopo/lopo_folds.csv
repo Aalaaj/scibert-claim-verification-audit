@@ -1,0 +1,8 @@
+held_out,n_heldout,heldout_acc_before,heldout_acc_after,heldout_f1_before,heldout_f1_after,gt_acc,gt_macro_f1,gt_result_f1
+Accurate and explainable ICD-10-CM diagnosis coding,80,0.6375,0.9375,0.5124,0.8969,0.6899,0.6668,0.6497
+Benchmarking Candidate Coverage in Typed Decision Models,76,0.4605,0.7895,0.378,0.7708,0.7028,0.6775,0.6505
+Comparing DXA and MRI body composition measurements in cross-sectional and longitudinal cohorts,83,0.5181,0.6867,0.5123,0.6835,0.6981,0.6712,0.641
+Do Large Language Models Know Colombian Law,148,0.3446,0.8851,0.3695,0.8722,0.7099,0.6766,0.6343
+Does AI-Encoded Meaning Align with Human Meaning,85,0.5529,0.7765,0.4192,0.7763,0.7075,0.6766,0.6458
+JUMPING THE LINE EXPLOITING LENGTH PREDICTIONS,107,0.4206,0.7664,0.3835,0.755,0.6993,0.6672,0.6367
+Native language identification from text,87,0.6322,0.8851,0.5103,0.8799,0.6934,0.6676,0.6433

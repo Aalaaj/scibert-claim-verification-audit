@@ -1,0 +1,5 @@
+k_docs,k_sents,retrieval_coverage,gold_evidence_coverage,label_only_precision,label_only_recall,label_only_f1
+1,2,0.453,0.601,0.305,0.287,0.296
+3,2,0.623,0.761,0.139,0.359,0.201
+5,2,0.69,0.835,0.095,0.383,0.152
+10,2,0.76,0.883,0.058,0.426,0.102
